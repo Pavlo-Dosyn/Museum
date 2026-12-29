@@ -1,0 +1,56 @@
+.button {
+  box-sizing: border-box;
+
+  --button-height: 50px;
+
+  height: var(--button-height);
+
+  @include on-tablet {
+    --button-height: 70px;
+  }
+
+  &__text {
+    border: 1px solid $green-color;
+    flex: 1;
+    line-height: var(--button-height);
+    text-align: center;
+    text-transform: uppercase;
+  }
+
+  &__logo {
+    position: relative;
+    width: 80px;
+    background-color: $green-color;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    &::after {
+      content: '';
+      background: url('../images/arrow.svg');
+      background-position: center;
+      background-repeat: no-repeat;
+      width: 24px;
+      height: 24px;
+      position: absolute;
+    }
+
+    @include on-tablet {
+      width: 70px;
+    }
+  }
+
+  &--primary {
+    font-family: 'IBM Plex Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: $black-color;
+    display: flex;
+    width: 280px;
+    margin: 0 auto;
+
+    @include on-tablet {
+      width: 270px;
+    }
+  }
+}

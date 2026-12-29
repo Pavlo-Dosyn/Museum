@@ -1,19 +1,67 @@
 <!doctype html>
-<html lang="en">
+<html
+  lang="en"
+  class="page"
+>
   <head>
     <meta charset="UTF-8" />
     <meta
       name="viewport"
       content="width=device-width, initial-scale=1.0"
     />
-    <title>Title</title>
+    <link
+      rel="icon"
+      href="src/images/namu.svg"
+      type="image/svg+xml"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+    <title>NAMU</title>
     <link
       rel="stylesheet"
       href="src/styles/main.scss"
     />
+    <script
+      src="src/scripts/main.js"
+      defer
+    ></script>
   </head>
-  <body>
-    <h1>Hello Mate Academy</h1>
-    <script src="src/scripts/main.js"></script>
+  <body class="page__body">
+    <header class="header">
+      <div class="header__container">
+        <div class="header__top">
+          <a
+            href="#"
+            class="icon icon--burger"
+          ></a>
+          <a
+            href="#"
+            class="header__logo"
+          >
+            <img
+              src="src/images/namu.svg"
+              alt="namu"
+            />
+          </a>
+        </div>
+        <div class="header__img"></div>
+        <div class="header__content">
+          <h1 class="header__title">Художній музей</h1>
+          <a
+            href="#"
+            class="button button--primary"
+          >
+            <span class="button__text">Квитки</span>
+            <span class="button__logo"></span>
+          </a>
+        </div>
+      </div>
+    </header>
   </body>
 </html>

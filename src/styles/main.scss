@@ -1,7 +1,6 @@
-@import 'utils';
-@import 'fonts';
-@import 'typography';
-
-body {
-  background: $c-gray;
-}
+@import '../styles/utils/vars';
+@import '../styles/utils/mixins';
+@import 'basic';
+@import 'header';
+@import 'button';
+@import 'icon';
