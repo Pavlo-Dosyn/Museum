@@ -1,0 +1,66 @@
+.events {
+  margin-bottom: 60px;
+
+  @include on-tablet {
+    margin-bottom: 112px;
+  }
+
+  @include on-desktop {
+    margin-bottom: 104px;
+  }
+
+  &__title {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 100%;
+    color: $black-color;
+    text-align: center;
+    margin-bottom: 40px;
+
+    @include on-tablet {
+      font-size: 48px;
+      text-align: left;
+    }
+  }
+
+  &__card {
+    @include page-grid;
+
+    margin-bottom: 60px;
+
+    @include on-tablet {
+      margin-bottom: 64px;
+    }
+
+    @include on-desktop {
+      margin-bottom: 104px;
+    }
+
+    &:last-of-type {
+      margin-bottom: 0;
+    }
+
+    &-img {
+      grid-column: 1 / -1;
+
+      @include on-desktop {
+        grid-column: span 7;
+      }
+    }
+
+    &-content {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      grid-column: 1 / -1;
+
+      @include on-tablet {
+        grid-column: span 4;
+      }
+
+      @include on-desktop {
+        grid-column: 9 / -1;
+      }
+    }
+  }
+}
