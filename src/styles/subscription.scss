@@ -1,0 +1,65 @@
+.subscription {
+  box-sizing: border-box;
+  padding: 88px 0;
+  width: 100%;
+  min-height: 386px;
+  background-image: url('../images/Rectangle\ 22.3.png');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  @include on-tablet {
+    background-image: url('../images/Rectangle\ 22.png');
+    padding: 82px 0;
+    min-height: 380px;
+  }
+
+  @include on-desktop {
+    padding: 163px 0;
+    min-height: 550px;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    text-align: center;
+
+    @include on-tablet {
+      gap: 64px;
+    }
+
+    @include on-desktop {
+      gap: 72px;
+    }
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    @include on-tablet {
+      gap: 16px;
+    }
+  }
+
+  &__title {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 100%;
+    color: $white-color;
+
+    @include on-tablet {
+      font-size: 48px;
+    }
+  }
+
+  &__description {
+    font-family: 'IBM Plex Sans', sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 150%;
+    color: $white-color;
+  }
+}

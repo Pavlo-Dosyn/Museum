@@ -4,12 +4,22 @@
   --button-height: 50px;
 
   height: var(--button-height);
+  cursor: pointer;
 
   @include on-tablet {
     --button-height: 70px;
   }
 
+  &:focus-visible {
+    outline: 2px solid $green-color;
+    outline-offset: 3px;
+  }
+
   &__text {
+    font-family: 'IBM Plex Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: $black-color;
     border: 1px solid $green-color;
     flex: 1;
     line-height: var(--button-height);
@@ -17,17 +27,15 @@
     text-transform: uppercase;
   }
 
-  &__logo {
+  &__arrow {
     position: relative;
-    width: 80px;
-    background-color: $green-color;
+    width: 50px;
     display: flex;
     justify-content: center;
     align-items: center;
 
     &::after {
       content: '';
-      background: url('../images/arrow.svg');
       background-position: center;
       background-repeat: no-repeat;
       width: 24px;
@@ -38,13 +46,26 @@
     @include on-tablet {
       width: 70px;
     }
+
+    &--green {
+      background-color: $green-color;
+
+      &::after {
+        background-image: url('../images/arrow.svg');
+      }
+    }
+
+    &--orange {
+      background-color: $orange-color;
+      border: none;
+
+      &::after {
+        background-image: url('../images/arrow2.svg');
+      }
+    }
   }
 
   &--primary {
-    font-family: 'IBM Plex Sans', sans-serif;
-    font-size: 16px;
-    font-weight: 500;
-    color: $black-color;
     display: flex;
     width: 280px;
     margin: 0 auto;

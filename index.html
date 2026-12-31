@@ -54,11 +54,11 @@
         <div class="header__content">
           <h1 class="header__title">Художній музей</h1>
           <a
-            href="#"
+            href="#subscription"
             class="button button--primary"
           >
             <span class="button__text">Квитки</span>
-            <span class="button__logo"></span>
+            <span class="button__arrow button__arrow--green"></span>
           </a>
         </div>
       </div>
@@ -160,6 +160,42 @@
             <div class="gallery__dote"></div>
             <div class="gallery__dote"></div>
             <div class="gallery__dote"></div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="section subscription"
+        id="subscription"
+      >
+        <div class="container">
+          <div class="subscription__content">
+            <div class="subscription__info">
+              <h2 class="subscription__title">Підписка</h2>
+              <p class="subscription__description">
+                Бути в курсі всіх актуальних подій та останніх новин.
+              </p>
+            </div>
+
+            <form
+              action="#"
+              class="form"
+              onsubmit="
+                this.reset();
+                return false;
+              "
+            >
+              <input
+                type="email"
+                class="form__input"
+                placeholder="E-mail"
+                name="email"
+                required
+              />
+              <button
+                class="button button__arrow button__arrow--orange"
+                type="submit"
+              ></button>
+            </form>
           </div>
         </div>
       </section>
